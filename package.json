@@ -24,9 +24,9 @@
     "deploy": "npm run deploy:web && FUNCTIONS_DISCOVERY_TIMEOUT=120 firebase deploy --only functions"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "^5.3.0",
-    "firebase": "^13.1.0",
-    "lucide-react": "^1.61.0",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "firebase": "^13.5.1",
+    "lucide-react": "^1.96.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "workbox-core": "^7.4.1",
@@ -36,16 +36,16 @@
     "workbox-strategies": "^7.4.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.2",
+    "@biomejs/biome": "2.6.12",
     "@firebase/rules-unit-testing": "^6.0.0",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "sharp": "^0.35.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vite-plugin-pwa": "^2.0.0",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "overrides": {
     "@grpc/grpc-js": "^1.13.6"
